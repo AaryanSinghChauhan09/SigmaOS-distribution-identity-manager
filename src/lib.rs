@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-distribution-identity-manager — OS & machine identity.
 //!
 //! Parses /etc/os-release, /etc/hostname, DMI sysfs, and
