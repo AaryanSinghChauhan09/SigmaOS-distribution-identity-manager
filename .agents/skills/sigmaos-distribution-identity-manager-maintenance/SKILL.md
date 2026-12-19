@@ -1,6 +1,6 @@
 ---
 name: sigmaos-distribution-identity-manager-maintenance
-description: Maintain SigmaOS-distribution-identity-manager (system): Distribution Identity Manager
+description: "Maintain SigmaOS-distribution-identity-manager (system): Distribution Identity Manager"
 ---
 
 # SigmaOS-distribution-identity-manager Maintenance & Parity Skill
