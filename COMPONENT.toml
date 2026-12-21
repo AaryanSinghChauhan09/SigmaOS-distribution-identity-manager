@@ -7,7 +7,7 @@ description = "Distribution Identity Manager"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-distribution-identity-manager"]
 depends_on = []
 
 [maturity]
