@@ -1,6 +1,6 @@
 # SigmaOS-distribution-identity-manager
 
-- **Description:** Distribution Identity Manager
+- **Description:** OS & machine identity.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~312 non-empty LOC
 - **Tests:** `tests/` present

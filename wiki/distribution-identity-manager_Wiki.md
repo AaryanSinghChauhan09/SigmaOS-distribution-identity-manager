@@ -1,6 +1,6 @@
 # SigmaOS-distribution-identity-manager Component Wiki
 
-Distribution Identity Manager
+OS & machine identity.
 
 ## Component contract
 

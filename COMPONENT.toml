@@ -3,7 +3,7 @@ name = "SigmaOS-distribution-identity-manager"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Distribution Identity Manager"
+description = "OS & machine identity."
 upstream = []
 
 [contract]
