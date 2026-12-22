@@ -4,7 +4,7 @@ Distribution Identity Manager
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-distribution-identity-manager`
 - **Maturity:** Implemented
 - **Language:** rust
 
