@@ -1,6 +1,7 @@
 ## SigmaOS-distribution-identity-manager
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-distribution-identity-manager — Development Plan
 - [distribution-identity-manager_Wiki](distribution-identity-manager_Wiki.md) — SigmaOS-distribution-identity-manager Component Wiki
 
 ## Fleet
